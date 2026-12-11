@@ -32,7 +32,7 @@
     "node": ">=20.9.0"
   },
   "dependencies": {
-    "afrim": "^0.5.0",
+    "afrim": "^0.5.1",
     "ky": "^2.0.2",
     "textarea-caret": "^3.1.0"
   },
